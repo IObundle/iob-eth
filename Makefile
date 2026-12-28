@@ -46,6 +46,7 @@ sim-waves:
 	nix-shell --run "make -C $(BUILD_DIR) sim-waves"
 
 sim-test: sim-run
+	-sh r404_probe.sh || true
 
 .PHONY: sim-build sim-run sim-waves sim-test
 
